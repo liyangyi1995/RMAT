@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_check",
+  "source_file": "check.sas",
+  "source_blob_sha": "685f110bb7051f0e286fd241487492583512f0c2",
+  "source_commit": "2188077ed81f57e6d0a005b1b0e52ca64a41811d",
+  "notes": "RMAT ASH Table 2 QC extract. A PROC SQL filtered SELECT that pulls usubjid/indication/ldhmxcat for CAR-T-naive safety-analysis subjects (ashsaffl='Y' and cart_cht='CAR T Naïve') out of the ADaM ADSL dataset. Original reads a study-specific Windows adam libname; autoexec provisions a 5-subject ADSL sample whose columns and flag values match the WHERE clause (incl. the exact 'CAR T Naïve' value). The get_indication table resolves to the three expected subjects. Program body is byte-identical to upstream except the top-of-file adam libname path."
+}

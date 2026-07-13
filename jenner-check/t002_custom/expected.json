@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-13T07:52:00Z",
+  "_captured_run_id": "r_b2e8b75ca49c4f1b9d44e0c3e53218d0",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote naive (4 rows, 3 columns).",
+    "NOTE: Wrote death1 (2 rows, 4 columns).",
+    "NOTE: Wrote ae (2 rows, 3 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

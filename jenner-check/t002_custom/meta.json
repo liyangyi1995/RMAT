@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_custom",
+  "source_file": "custom.sas",
+  "source_blob_sha": "e83f523c32e21e461cb1011aa842ac5ccdd5ecb4",
+  "source_commit": "2188077ed81f57e6d0a005b1b0e52ca64a41811d",
+  "notes": "RMAT custom listings cross-check. Assembles a Grade-5 (death) safety check by deriving the 2L/3L eligibility cohort, then merging in death dates and fatal AEs via DATA-step merges, BY-group first.subject handling and subsetting IFs. Original reads a study-specific Windows rawr libname; autoexec provisions a small sample rawr library matching the columns and eligibility strings the program filters on (incl. the exact 'CAR T Naïve' value), and tfldata is redirected to a local library. Program body is byte-identical to upstream except the two top-of-file libname paths."
+}
