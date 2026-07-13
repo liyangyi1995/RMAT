@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-07-13T07:59:00Z",
+  "_captured_run_id": "r_7f9bc129c04a444cbb518c6aed3dbc1f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote adam.adsl (5 rows, 5 columns).",
+    "NOTE: Table get_indication created."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

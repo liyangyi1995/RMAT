@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_t_dm",
+  "source_file": "t_dm.sas",
+  "source_blob_sha": "3e3ba1a79478a6ff68e34325ea8b74487bdc062d",
+  "source_commit": "2188077ed81f57e6d0a005b1b0e52ca64a41811d",
+  "notes": "RMAT demographics QC table. Builds an age/sex/race/ethnicity/ECOG/LVEF summary table via PROC FORMAT value maps, the %md1 (PROC MEANS) and %md2 (PROC FREQ) macros, call symput for group totals, and PROC TRANSPOSE. Original reads a study-specific Windows rawr libname; autoexec provisions a 6-subject sample rawr library matching the columns and eligibility strings the program filters on (incl. the exact 'CAR T Naïve' value), and tfldata is redirected to WORK. Program body is byte-identical to upstream except the two top-of-file libname paths."
+}
